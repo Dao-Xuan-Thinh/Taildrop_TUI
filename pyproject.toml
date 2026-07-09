@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taildrop-tui"
+version = "0.1.0"
+description = "A friendly TUI for Taildrop (Tailscale file transfer): drop files, pick devices, auto-receive."
+requires-python = ">=3.10"
+dependencies = ["textual>=0.80"]
+
+[project.scripts]
+taildrop-tui = "taildrop_tui.app:main"
+
+[tool.setuptools.packages.find]
+include = ["taildrop_tui*"]
